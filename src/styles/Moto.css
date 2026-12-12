@@ -1,0 +1,460 @@
+/* ==================================================
+   1. CONFIGURACIÓN GENERAL
+   ================================================== */
+
+:root {
+    --fondo: #101114;
+    --superficie: #1b1e23;
+    --superficie-secundaria: #252930;
+
+    --texto: #f5f5f6;
+    --texto-secundario: #a4a7ad;
+
+    --rojo: #ed2438;
+    --rojo-hover: #c91c2e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ==================================================
+   2. ENCABEZADO Y LOGOTIPO
+   ================================================== */
+
+.encabezado {
+    width: 94%;
+    max-width: 1250px;
+    margin: 8px auto 12px;
+    padding: 18px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    background: #08090b;
+    border-radius: 10px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #7026a8;
+}
+
+.logo span {
+    color: var(--rojo);
+}
+
+
+/* ==================================================
+   3. MENÚ DE NAVEGACIÓN
+   ================================================== */
+
+.navegacion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 13px;
+}
+
+.navegacion a {
+    color: var(--texto);
+    transition: color 0.3s;
+}
+
+.navegacion a:hover,
+.navegacion a.active {
+    color: var(--rojo);
+}
+
+
+/* ==================================================
+   4. CONTENIDO GENERAL
+   ================================================== */
+
+main {
+    width: 94%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.seccion {
+    width: 100%;
+    padding: 0 0 12px;
+}
+
+h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    margin-bottom: 12px;
+}
+
+
+/* ==================================================
+   5. BANNER PRINCIPAL
+   ================================================== */
+
+.banner {
+    width: 100%;
+    min-height: 300px;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 20px;
+
+    background: var(--superficie);
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.banner-texto {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.etiqueta {
+    color: var(--rojo);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.banner-texto h1 {
+    font-size: clamp(30px, 3.5vw, 45px);
+    line-height: 1.15;
+    margin: 12px 0;
+}
+
+.banner-texto p {
+    color: var(--texto);
+    margin-bottom: 8px;
+}
+
+.banner-imagen {
+    width: 100%;
+    height: 280px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.banner-imagen img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 10px;
+}
+
+
+/* ==================================================
+   6. BOTONES
+   ================================================== */
+
+.boton {
+    display: inline-block;
+    align-self: flex-start;
+
+    padding: 10px 17px;
+    margin: 8px 5px 5px 0;
+
+    background: var(--rojo);
+    color: white;
+    border-radius: 7px;
+
+    font-size: 12px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.boton:hover {
+    background: var(--rojo-hover);
+}
+
+
+/* ==================================================
+   7. SECCIÓN MODELOS DESTACADOS
+   ================================================== */
+
+.bloque-destacados {
+    width: 100%;
+    display: block;
+    padding: 12px 0;
+}
+
+.bloque-destacados h2 {
+    width: 100%;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+
+/* ==================================================
+   8. TARJETAS DE MOTOCICLETAS DESTACADAS
+   ================================================== */
+
+.rejilla-productos {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 0 0 25px;
+}
+
+.producto {
+    width: 100%;
+    min-width: 0;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: var(--superficie-secundaria);
+    border: 1px solid #30343b;
+    border-radius: 12px;
+}
+
+.producto img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.producto h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.producto p {
+    font-size: 14px;
+    color: var(--texto-secundario);
+    margin-bottom: 12px;
+}
+
+.producto .boton {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+
+/* ==================================================
+   9. LÍNEAS BAJAJ
+   ================================================== */
+
+.lineas {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 12px;
+}
+
+.lineas a {
+    width: 100%;
+    min-width: 0;
+    padding: 22px 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--superficie-secundaria);
+    color: var(--texto);
+    border: 1px solid #30343b;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    transition: background 0.3s;
+}
+
+.lineas a:hover {
+    background: var(--rojo);
+}
+
+/* ==========================================
+   DESPLEGABLES MOTO G3
+   ========================================== */
+
+.campo-cuenta select {
+    width: 100%;
+    padding: 11px 12px;
+    background-color: #000000;
+    color: #ffffff;
+    border: 1px solid #3a3e46;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    outline: none;
+    cursor: pointer;
+}
+
+/* Todas las opciones */
+.campo-cuenta select option {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Opción seleccionada */
+.campo-cuenta select option:checked {
+    background-color: #ed2438;
+    color: #ffffff;
+}
+
+/* Al abrir el desplegable */
+.campo-cuenta select:focus {
+    border-color: #ed2438;
+}
+
+/* Campos deshabilitados */
+.campo-cuenta select:disabled {
+    background-color: #000000;
+    color: #ffffff;
+    opacity: 0.65;
+}
+
+
+/* ==========================================
+   SELECTORES PERSONALIZADOS MOTO G3
+   ========================================== */
+
+.selector-personalizado {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Botón principal del selector */
+.selector-personalizado-boton {
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    background: #000000;
+    color: #ffffff;
+
+    border: 1px solid #3a3e46;
+    border-radius: 7px;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    text-align: left;
+
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.selector-personalizado-boton:hover,
+.selector-personalizado.abierto .selector-personalizado-boton {
+    border-color: #ed2438;
+}
+
+.selector-personalizado-flecha {
+    color: #ed2438;
+    font-size: 11px;
+}
+
+/* Lista desplegada */
+.selector-personalizado-lista {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    z-index: 1000;
+
+    width: 100%;
+    max-height: 230px;
+    overflow-y: auto;
+
+    padding: 4px;
+
+    background: #000000;
+    border: 1px solid #3a3e46;
+    border-radius: 7px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* OPCIONES DEL SELECTOR */
+.selector-personalizado-opcion {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+
+    background: #000000;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 4px;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    text-align: left;
+
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+/* ROJO INTENSO AL PASAR EL CURSOR */
+.selector-personalizado-opcion:hover {
+    background: #ed2438;
+    color: #ffffff;
+}
+
+/* ROJO INTENSO AL RECIBIR EL FOCO DEL TECLADO */
+.selector-personalizado-opcion:focus-visible {
+    background: #ed2438;
+    color: #ffffff;
+    outline: 2px solid #ffffff;
+    outline-offset: -2px;
+}
+
+/* LA OPCIÓN SELECCIONADA NO QUEDA ROJA */
+.selector-personalizado-opcion.seleccionada {
+    background: #000000;
+    color: #ffffff;
+}
+
+/* SI LA OPCIÓN SELECCIONADA RECIBE EL FOCO,
+   SE MUESTRA ROJA MIENTRAS SE NAVEGA */
+.selector-personalizado-opcion.seleccionada:hover,
+.selector-personalizado-opcion.seleccionada:focus-visible {
+    background: #ed2438;
+    color: #ffffff;
+}

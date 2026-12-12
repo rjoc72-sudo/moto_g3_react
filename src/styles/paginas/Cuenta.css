@@ -1,0 +1,209 @@
+/* ============================================
+   PÁGINA MI CUENTA
+============================================ */
+
+.cuenta-portada {
+    padding: 35px 25px;
+    margin-bottom: 20px;
+    background: var(--superficie);
+    border: 1px solid #30343b;
+    border-radius: 12px;
+}
+
+.cuenta-portada h1 {
+    margin: 10px 0;
+}
+
+.cuenta-portada p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+}
+
+.cuenta-contenedor {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 22px;
+
+    background: var(--superficie-secundaria);
+    border: 1px solid #30343b;
+    border-radius: 12px;
+}
+
+.cuenta-selector {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.cuenta-tab {
+    padding: 12px;
+    background: #17191d;
+    color: var(--texto);
+    border: 1px solid #3a3e46;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.cuenta-tab.activo {
+    background: var(--rojo);
+    border-color: var(--rojo);
+    color: white;
+}
+
+.cuenta-formulario h2 {
+    color: var(--rojo);
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.cuenta-descripcion {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.cuenta-formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.campo-cuenta {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.campo-cuenta label {
+    color: var(--texto);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.campo-cuenta input {
+    width: 100%;
+    padding: 11px 12px;
+
+    background: #17191d;
+    color: var(--texto);
+
+    border: 1px solid #3a3e46;
+    border-radius: 7px;
+
+    font-size: 13px;
+    outline: none;
+}
+
+.campo-cuenta input:focus {
+    border-color: var(--rojo);
+}
+
+.campo-cuenta input::placeholder {
+    color: #858991;
+}
+
+.cuenta-formulario .boton {
+    border: none;
+    cursor: pointer;
+    padding: 12px 20px;
+}
+
+.mensaje-cuenta {
+    margin-top: 16px;
+    padding: 12px;
+
+    background: #173c2a;
+    border: 1px solid #267a4b;
+    border-radius: 7px;
+
+    color: #b9f2ce;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.cuenta-visitante {
+    margin-top: 22px;
+    padding: 16px;
+
+    text-align: center;
+    background: #17191d;
+    border-radius: 8px;
+}
+
+.cuenta-visitante p {
+    color: var(--texto);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.cuenta-visitante span {
+    display: block;
+    color: var(--texto-secundario);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* ============================================
+   PERFIL DEL CLIENTE
+============================================ */
+
+.perfil-cliente h2 {
+    color: var(--rojo);
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.dato-perfil {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 13px 10px;
+    margin-bottom: 8px;
+
+    background: #17191d;
+    border: 1px solid #30343b;
+    border-radius: 7px;
+}
+
+.dato-perfil strong {
+    color: var(--texto);
+    font-size: 13px;
+}
+
+.dato-perfil span {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.mensaje-cuenta.mensaje-exito {
+    background: #173c2a;
+    border-color: #267a4b;
+    color: #b9f2ce;
+}
+
+/* BOTÓN CERRAR SESIÓN DEL MENÚ */
+.boton-cerrar-sesion {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: transparent;
+    color: #EF626B;
+    border: 1px solid #EF626B;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.boton-cerrar-sesion:hover {
+    background: rgba(239, 98, 107, 0.12);
+    border-color: #EF3340;
+    color: #EF3340;
+}

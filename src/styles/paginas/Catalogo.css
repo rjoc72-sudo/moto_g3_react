@@ -1,0 +1,139 @@
+/* ==================================================
+   10. CATÁLOGO BAJAJ
+   ================================================== */
+
+.catalogo {
+    padding: 20px 0;
+}
+
+.catalogo-titulo {
+    margin-bottom: 25px;
+}
+
+.catalogo-titulo h1 {
+    margin: 10px 0;
+}
+
+.catalogo-titulo p {
+    color: var(--texto-secundario);
+}
+
+
+/* FILTROS DEL CATÁLOGO */
+
+.filtros-catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.filtro {
+    padding: 11px 22px;
+    background: var(--superficie-secundaria);
+    color: var(--texto);
+    border: 1px solid #30343b;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.filtro:hover,
+.filtro.activo {
+    background: var(--rojo);
+    border-color: var(--rojo);
+}
+
+
+/* CUADRÍCULA DEL CATÁLOGO */
+
+.rejilla-catalogo {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+
+/* TARJETAS DEL CATÁLOGO */
+
+.tarjeta-catalogo {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    background: var(--superficie-secundaria);
+    border: 1px solid #30343b;
+    border-radius: 12px;
+}
+
+
+/* IMÁGENES DEL CATÁLOGO */
+
+.imagen-catalogo {
+    width: 100%;
+    height: 220px;
+    padding: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #17191d;
+}
+
+.imagen-catalogo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* INFORMACIÓN DE LAS TARJETAS */
+
+.datos-catalogo {
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.datos-catalogo h3 {
+    color: var(--texto);
+    font-size: 18px;
+    margin: 5px 0 8px;
+}
+
+
+/* PRECIO DE LA MOTOCICLETA */
+
+.datos-catalogo .precio-catalogo {
+    color: var(--rojo);
+    font-size: 21px;
+    font-weight: bold;
+    margin: 8px 0 0;
+    text-transform: none;
+}
+
+
+/* TEXTO PRECIO REFERENCIAL */
+
+.datos-catalogo .etiqueta-precio {
+    color: var(--texto-secundario);
+    font-size: 11px;
+    font-weight: normal;
+    text-transform: none;
+    margin-bottom: 12px;
+}
+
+
+/* BOTÓN DE LA TARJETA */
+
+.datos-catalogo .boton {
+    margin-top: auto;
+}

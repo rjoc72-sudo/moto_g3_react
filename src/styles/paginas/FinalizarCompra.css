@@ -1,0 +1,228 @@
+
+/* ==============================
+   FINALIZAR COMPRA
+============================== */
+
+.finalizar-portada {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.finalizar-portada h1 {
+    margin: 12px 0;
+}
+
+.modalidad-compra,
+.finalizar-formulario,
+.finalizar-resumen,
+.compra-confirmada {
+    background: #18191d;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.modalidad-opciones {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.modalidad-opcion {
+    flex: 1;
+    min-width: 220px;
+    padding: 18px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    background: #202127;
+    color: #fff;
+    cursor: pointer;
+    text-align: left;
+    font-weight: 600;
+}
+
+.modalidad-opcion span {
+    display: block;
+    margin-top: 8px;
+    color: #aaa;
+    font-size: 13px;
+}
+
+.modalidad-opcion.activa {
+    border-color: #ef3340;
+    background: rgba(239, 51, 64, 0.10);
+}
+
+.finalizar-contenedor {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.finalizar-formulario h2,
+.finalizar-resumen h2 {
+    margin-bottom: 22px;
+}
+
+.datos-registrados .dato-perfil {
+    margin: 12px 0;
+}
+
+.descuento-aviso {
+    color: #ef626b;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.finalizar-producto {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid #383838;
+}
+
+.finalizar-producto img {
+    width: 95px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.finalizar-producto p {
+    color: #aaa;
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.finalizar-producto span {
+    color: #ef626b;
+    font-weight: 600;
+}
+
+.finalizar-resumen .resumen-fila {
+    margin-top: 12px;
+}
+
+.finalizar-confirmar {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.compra-aviso {
+    color: #aaa;
+    font-size: 12px;
+    margin: 18px 0;
+}
+
+.compra-confirmada {
+    max-width: 700px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.compra-confirmada h1 {
+    margin: 18px 0;
+    color: #ef626b;
+}
+
+.confirmacion-numero {
+    padding: 18px;
+    margin: 20px 0;
+    background: #202127;
+    border-radius: 8px;
+}
+
+.confirmacion-numero strong,
+.confirmacion-numero span {
+    display: block;
+    margin: 5px;
+}
+
+.confirmacion-resumen {
+    text-align: left;
+    margin: 20px 0;
+}
+
+/* DIRECCIÓN Y MÉTODOS DE PAGO */
+
+.datos-entrega {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #383838;
+}
+
+.datos-entrega h2,
+.metodos-pago h2 {
+    margin-bottom: 12px;
+}
+
+.datos-entrega .campo-cuenta {
+    margin-bottom: 16px;
+}
+
+.metodos-pago {
+    margin-top: 25px;
+    padding-top: 22px;
+    border-top: 1px solid #383838;
+}
+
+.metodos-pago > p {
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.metodo-pago-opcion {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    margin: 9px 0;
+    background: #202127;
+    border: 1px solid #383838;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.metodo-pago-opcion input {
+    accent-color: #ef3340;
+    width: 17px;
+    height: 17px;
+}
+
+.metodo-pago-opcion:has(input:checked) {
+    border-color: #ef626b;
+    background: rgba(239, 51, 64, 0.08);
+}
+
+/* PROMOCIÓN DE REGISTRO EN FINALIZAR COMPRA */
+
+.registro-promocion {
+    margin-top: 20px;
+    padding: 22px;
+    background: linear-gradient(
+        120deg,
+        #202127,
+        #29212a
+    );
+    border: 1px solid #ef626b;
+    border-radius: 10px;
+}
+
+.registro-promocion h3 {
+    color: #ef626b;
+    margin-bottom: 8px;
+}
+
+.registro-promocion p {
+    color: #b8b8b8;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.registro-promocion a:not(.boton) {
+    color: #ef626b;
+    font-weight: 600;
+}
